@@ -1,26 +1,26 @@
-#TECNOLOGICO NACIONAL DE MEXICO
-##INSTITUTO TECNOLOGICO DE PACHUCA
+# TECNOLOGICO NACIONAL DE MEXICO
+## INSTITUTO TECNOLOGICO DE PACHUCA
 ## EXAMEN DE UNIDADES III Y IV DE GRAFICACION
-##Integrantes:
-###Cruz Pérez Nelida Yareni -23200824 
-###Villa Anaya Melina -23200906
-##Fecha: 15-04-2026
+## Integrantes:
+### Cruz Pérez Nelida Yareni -23200824 
+### Villa Anaya Melina -23200906
+## Fecha: 15-04-2026
 
-##Contexto
+## Contexto
 
-###El videojuego presenta un escenario espacial donde diferentes gatos con apariencia alienígena se desplazan constantemente en distintas direcciones. Estos objetos interactúan entre sí mediante colisiones, generando efectos visuales que simulan choques en el espacio.
+### El videojuego presenta un escenario espacial donde diferentes gatos con apariencia alienígena se desplazan constantemente en distintas direcciones. Estos objetos interactúan entre sí mediante colisiones, generando efectos visuales que simulan choques en el espacio.
 
-##Objetivo
+## Objetivo
 
-###El objetivo del jugador es eliminar la mayor cantidad de gatos alienígenas posibles mediante clics, incrementando así su puntaje.
+### El objetivo del jugador es eliminar la mayor cantidad de gatos alienígenas posibles mediante clics, incrementando así su puntaje.
 
-##Justificación
+## Justificación
 
-###Este proyecto se desarrolló con el fin de aplicar conceptos de programación en JavaScript utilizando Canvas 2D, incluyendo animación, control de eventos, uso de imágenes y detección de colisiones entre objetos.
+### Este proyecto se desarrolló con el fin de aplicar conceptos de programación en JavaScript utilizando Canvas 2D, incluyendo animación, control de eventos, uso de imágenes y detección de colisiones entre objetos.
 
-##Operación
-###Los gatos se mueven en múltiples direcciones con distintas velocidades. El jugador utiliza una nave espacial para hacer clic sobre los objetos. Al hacer clic en un gato, este desaparece y aparece en otra posición aleatoria. Las colisiones entre gatos generan un breve destello visual. Se muestra un contador con el número de objetos eliminados
+## Operación
+### Los gatos se mueven en múltiples direcciones con distintas velocidades. El jugador utiliza una nave espacial para hacer clic sobre los objetos. Al hacer clic en un gato, este desaparece y aparece en otra posición aleatoria. Las colisiones entre gatos generan un breve destello visual. Se muestra un contador con el número de objetos eliminados
 
-##Conclusión
+## Conclusión
 
-###El desarrollo del videojuego permitió comprender el manejo de animaciones en tiempo real, así como la interacción entre el usuario y los elementos gráficos en un entorno dinámico.
+### El desarrollo del videojuego permitió comprender el manejo de animaciones en tiempo real, así como la interacción entre el usuario y los elementos gráficos en un entorno dinámico.
