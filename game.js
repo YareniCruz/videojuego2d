@@ -12,7 +12,7 @@ let img = new Image();
 img.src = "assets/img/gatito.png";
 
 let objects = [];
-let flashes = []; // flashes de colisión
+let flashes = []; // flashes de  colisión
 
 const TOTAL = 25;
 const MOVEMENTS = ["down","up","diagonal","circular"];
